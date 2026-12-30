@@ -7,6 +7,10 @@ plugins {
 android {
     namespace = "dev.temproot"
     compileSdk = 35
+    compileOptions {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+    }
 
     defaultConfig {
         applicationId = "dev.temproot"
