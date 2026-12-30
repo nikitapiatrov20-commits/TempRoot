@@ -69,6 +69,7 @@ private fun scanDevice(): DeviceReport {
     )
 }
 
+@OptIn(ExperimentalMaterial3Api::class) 
 @Composable
 private fun TempRootScreen(report: DeviceReport, onRefresh: () -> Unit) {
     Scaffold(
